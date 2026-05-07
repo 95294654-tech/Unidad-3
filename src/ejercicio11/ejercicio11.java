@@ -15,9 +15,39 @@ public static void main(String[] args) {
 	depositarDinero();
 	retirarDinero();
 	mostrarMenu();
+	ingresarSalida();
+	validarIngreso();
+	
 }
 
-private static void mostrarMenu() {
+private static void verSaldo() {
+	System.out.println("el saldo es ");
+	
+	
+}
+private static void retirarDinero() {
+	System.out.println("cuento va a retirar");
+	retirarDinero = entrada.nextInt();
+}
+
+private static void depositarDinero() {
+	System.out.println("cuento va a depositar");
+	depositarDinero = entrada.nextInt();
+}
+private static void validarIngreso() {
+	while (saldoActual < 0 || retirarDinero > 500 ) {
+		System.out.println("puntaje incorecto . intentelo de nuevo");
+		saldoActual = entrada.nextInt();
+	}
+	}
+	
+
+private static void ingresarSalida() {
+ System.out.println("a finalizado adios");
+	
+}
+
+ private static void mostrarMenu() {
 	System.out.println("================");
 	System.out.println("     MENU       ");
 	System.out.println("================");
@@ -28,28 +58,25 @@ private static void mostrarMenu() {
     System.out.println("4- SALIR");
     
     opcion = entrada.next();
-    
-    
-   
-    
-    
-    
-
-}
-
-private static void retirarDinero() {
-	// TODO Auto-generated method stub
 	
-}
-
-private static void depositarDinero() {
-	// TODO Auto-generated method stub
+	if (opcion == 1) {
+		
+		verSaldo();
+		
+	}else if (opcion == 2 ) {
 	
-}
-
-private static void verSaldo() {
-	// TODO Auto-generated method stub
+		depositarDinero();
 	
-}
+	}else if (opcion == 3) {
+	
+		retirarDinero();
 
+	}else if (opcion == 4) {
+		ingresarSalida();
+	
+	
+while (opcion != 4);
+
+ }
+}
 }

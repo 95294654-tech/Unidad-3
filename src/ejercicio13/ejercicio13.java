@@ -1,6 +1,5 @@
 package ejercicio13;
 
-import java.util.Iterator;
 import java.util.Scanner;
 
 public class ejercicio13 {
@@ -24,8 +23,8 @@ public class ejercicio13 {
 				frase.charAt( i ) == 'u') {
 				sumaVocales++;
 			}
-			
 		}
+		
 		
 		System.out.println("La cantidad de vocales es: " + sumaVocales);
 		}
